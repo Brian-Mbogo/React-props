@@ -40,13 +40,4 @@ Update `src/players.js`:
 }
 ```
 
-## Images Not Showing?
-
-If you use online image links, they may fail to load because of no internet access, school/company network blocks, or the image host blocking hotlinking. This app falls back to a local placeholder if an image fails.
-
-To always show player photos offline, put images in `public/players/` with these exact names:
-
-- `mbappe.jpg`
-- `curry.jpg`
-- `rapinoe.jpg`
-- `kohli.jpg`
+`
