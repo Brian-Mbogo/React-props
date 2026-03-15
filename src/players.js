@@ -5,8 +5,7 @@ const players = [
     nationality: 'France',
     jerseyNumber: 7,
     age: 26,
-    imageUrl:
-      'https://upload.wikimedia.org/wikipedia/commons/a/a3/Kylian_Mbapp%C3%A9_2019.jpg',
+    imageUrl: `${process.env.PUBLIC_URL}/players/mbappe.jpg`,
   },
   {
     name: 'Stephen Curry',
@@ -14,8 +13,7 @@ const players = [
     nationality: 'United States',
     jerseyNumber: 30,
     age: 37,
-    imageUrl:
-      'https://upload.wikimedia.org/wikipedia/commons/9/98/Stephen_Curry_December_2014.jpg',
+    imageUrl: `${process.env.PUBLIC_URL}/players/curry.jpg`,
   },
   {
     name: 'Megan Rapinoe',
@@ -23,8 +21,7 @@ const players = [
     nationality: 'United States',
     jerseyNumber: 15,
     age: 39,
-    imageUrl:
-      'https://upload.wikimedia.org/wikipedia/commons/7/7f/Megan_Rapinoe_2019_%28cropped%29.jpg',
+    imageUrl: `${process.env.PUBLIC_URL}/players/rapinoe.jpg`,
   },
   {
     name: 'Virat Kohli',
@@ -32,10 +29,8 @@ const players = [
     nationality: 'India',
     jerseyNumber: 18,
     age: 37,
-    imageUrl:
-      'https://upload.wikimedia.org/wikipedia/commons/7/7e/Virat_Kohli_in_2023.jpg',
+    imageUrl: `${process.env.PUBLIC_URL}/players/kohli.jpg`,
   },
 ];
 
 export default players;
-

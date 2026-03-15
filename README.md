@@ -14,6 +14,7 @@ A small React app that displays a list of player cards using props (`Player`) an
 - `src/PlayersList.js` — renders the list of players
 - `src/players.js` — player data array (including `imageUrl`)
 - `src/assets/player-placeholder.svg` — local fallback image
+- `public/players/` — optional local player photos (recommended for offline use)
 
 ## Getting Started
 
@@ -38,3 +39,14 @@ Update `src/players.js`:
   imageUrl: 'https://example.com/photo.jpg'
 }
 ```
+
+## Images Not Showing?
+
+If you use online image links, they may fail to load because of no internet access, school/company network blocks, or the image host blocking hotlinking. This app falls back to a local placeholder if an image fails.
+
+To always show player photos offline, put images in `public/players/` with these exact names:
+
+- `mbappe.jpg`
+- `curry.jpg`
+- `rapinoe.jpg`
+- `kohli.jpg`
